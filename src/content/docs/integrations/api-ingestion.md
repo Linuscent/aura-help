@@ -6,21 +6,24 @@ sidebar:
 ---
 Use Aura's SBOM upload API from an existing CI pipeline or another trusted
 automation system. The same endpoint is used by repository workflows proposed
-through Aura's GitHub.com and GitLab.com connections.
+through Aura's GitHub.com and GitLab.com connections; direct uploads **do not
+require repository setup**.
 
 ## Prepare an upload
 
 Create or select an active product in the intended workspace. Obtain a personal
-workspace API key through **Workspace settings → API keys**, and keep its value
-in your automation platform's secret storage. Never commit the key to a
-repository or paste it into a workflow file.
+workspace API key through **Account → API keys**, with **Read and write**
+access for the owning workspace, and keep its value in your automation
+platform's secret storage. Never commit the key to a repository or paste it
+into a workflow file.
 
 Send an HTTPS `POST` request to `/api/sbom/upload` on your Aura instance with:
 
 - `Authorization: Bearer <AURA_API_KEY>`;
 - `Content-Type: application/json`;
 - `projectId`: the Aura product ID, not a GitHub or GitLab repository ID;
-- `sbomContent`: the CycloneDX JSON or XML document encoded as a JSON string.
+- `sbomContent`: the CycloneDX JSON or XML, or SPDX 2.3 JSON, document encoded
+  as a JSON string.
 
 The request body must fit within the 10 MiB upload limit, including its JSON
 envelope and escaping. A 10 MiB SBOM file may therefore be too large. Standard
@@ -55,7 +58,8 @@ See the provider guide for its exact trust requirements.
 
 ## Availability
 
-The manual API and workflow references are shown in **SBOM ingestion**.
+**Upload API reference** and **Manual workflows** are shown in **SBOM
+ingestion** and do not require repository setup.
 Automatic repository setup additionally requires provider configuration by
 your Aura administrator. It currently supports GitHub.com and GitLab.com, not
 self-managed instances.

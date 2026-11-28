@@ -37,8 +37,8 @@ Automatic repository setup requires:
 
 GitHub Enterprise is not supported by this connection flow. If GitHub shows
 **Unavailable** in **SBOM ingestion**, ask your Aura administrator to configure
-the GitHub App. The manual workflow reference remains available below the
-repository setup area.
+the GitHub App. **Manual workflows** remain available without a repository
+connection; see [SBOM Ingestion](/integrations/sbom-ingestion/#manual-workflows).
 
 ## Understand who can access the key
 
@@ -61,15 +61,16 @@ require environment-reviewer approval.
 ## Connect and review the workflow
 
 1. Select the intended workspace in Aura and open **SBOM ingestion**.
-2. Under **Connect a repository**, select **Install GitHub App** and grant access
-   to the intended repositories. Return to Aura and select **Connect GitHub**.
-   Installation and account authorization are separate steps.
-3. Under **Propose an ingestion workflow**, select GitHub, the repository and
-   the Aura product.
+2. Under **Repository setup**, **Connect a provider**: select **Install GitHub
+   App** and grant access to the intended repositories. Return to Aura and
+   select **Connect GitHub**. Installation and account authorization are
+   separate steps.
+3. Under **Configure a workflow**, select GitHub, the repository and the Aura
+   product.
 4. Enter the repository-relative **Lockfile path**, such as `pnpm-lock.yaml`
    or `services/api/uv.lock`. Parent directories and wildcards are not accepted.
 5. Choose the **Workspace API-key lifetime**: 30, 90 or 365 days.
-6. Select **Preview file changes**. Review the proposed
+6. Select **Preview file changes**. Under **Review and authorize**, review the proposed
    `.github/workflows/aura-sbom.yml` and the credential warning. Previewing does
    not create an API key or modify the repository.
 7. If the trust model is acceptable, check the consent box and select

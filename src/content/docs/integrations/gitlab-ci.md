@@ -29,8 +29,9 @@ or declare the complete stage list first. This avoids overriding stages defined
 by an included file.
 
 If GitLab.com shows **Unavailable** in **SBOM ingestion**, ask your Aura
-administrator to configure the connection. You can still adapt the manual
-GitLab reference shown below the repository setup area.
+administrator to configure the connection. **Manual workflows** remain
+available without a repository connection; see
+[SBOM Ingestion](/integrations/sbom-ingestion/#manual-workflows).
 
 ## Understand permissions and credentials
 
@@ -54,17 +55,18 @@ or branches before running the generated job.
 ## Connect and review the pipeline
 
 1. Select your workspace and open **SBOM ingestion** in Aura.
-2. Under **Connect a repository**, select **Connect GitLab.com** and review the
-   GitLab authorization request.
-3. Under **Propose an ingestion workflow**, select GitLab.com, the repository
-   and the existing Aura product.
+2. Under **Repository setup**, **Connect a provider**: select **Connect
+   GitLab.com** and review the GitLab authorization request.
+3. Under **Configure a workflow**, select GitLab.com, the repository and the
+   existing Aura product.
 4. Enter a supported **Lockfile path**, such as `package-lock.json` or
    `services/api/uv.lock`. Use a repository-relative path without parent
    directories or wildcards.
 5. Select a **Workspace API-key lifetime** of 30, 90 or 365 days, then select
    **Preview file changes**.
-6. Review `.gitlab/ci/aura-sbom.yml` and the proposed include/stage changes to
-   `.gitlab-ci.yml`. Previewing creates no key and makes no provider changes.
+6. Under **Review and authorize**, review `.gitlab/ci/aura-sbom.yml` and the
+   proposed include/stage changes to `.gitlab-ci.yml`. Previewing creates no key
+   and makes no provider changes.
 7. Read the key warning, check the consent box, then select
    **Create secret and open PR/MR**. Aura provisions the CI variable and opens a
    merge request.

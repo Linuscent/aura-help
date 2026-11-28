@@ -5,13 +5,11 @@ sidebar:
   order: 1
 ---
 SBOM ingestion sends a Software Bill of Materials to an existing Aura product
-and creates a release for analysis. You can upload a CycloneDX file manually,
-send it through the API, or generate and upload it from your CI pipeline.
-
-The **SBOM ingestion** area provides Aura-native examples for ingesting SBOMs
-through CI pipelines and direct API uploads.
-
-![The SBOM Ingestion area showing the Connect a repository options, the Quick API Reference, and the GitHub Actions workflow.](../../../assets/screenshots/integrations/sbom-ingestion.png)
+and creates a release for analysis. On **Advanced → SBOM ingestion** in Aura,
+**Repository setup** connects a repository for automated SBOM workflows,
+**Manual workflows** offers ready-to-use CI snippets, and **Upload API
+reference** documents direct API uploads; you can also upload a CycloneDX file
+manually inside a product.
 
 ## Workflow
 
@@ -31,11 +29,12 @@ flowchart LR
     ingest --> process
 ```
 
-## Connect a repository
+## Repository setup
 
-**Connect a repository** generates an SBOM in your own CI and proposes the
+**Repository setup** generates an SBOM in your own CI and proposes the
 configuration in a pull or merge request. Aura never builds your source or
-merges the change.
+merges the change. In **Repository setup**, **Connect a provider**, then
+**Configure a workflow**, then **Review and authorize**.
 
 Connections are private to your Aura account and workspace:
 
@@ -51,9 +50,10 @@ Availability depends on that server’s configuration.
 revoke the setup key in **Account → API keys**, or remove its CI secret and
 workflow.
 
-## Quick API reference
+## Upload API reference
 
-The API reference documents the direct upload endpoint:
+The API reference documents the direct upload endpoint and does not require
+repository setup:
 
 - **Endpoint:** `POST /api/sbom/upload`
 - **Authentication:** `Authorization: Bearer <AURA_API_TOKEN>`
@@ -65,7 +65,10 @@ The API reference documents the direct upload endpoint:
 SPDX JSON is converted for analysis; some relationship and custom-license detail
 may be absent.
 
-## GitHub Actions
+## Manual workflows
+
+**Manual workflows** lists **GitHub Actions**, **GitLab CI**, **Bitbucket
+Pipelines**, and **Jenkins**; they do not require repository setup.
 
 The **GitHub Actions** section provides a reference workflow for GitHub
 pipelines that uploads an SBOM to Aura on push to `main`:
@@ -124,7 +127,7 @@ content or declared version is unchanged. If you lose the upload response or a
 CI job times out, inspect the product's releases before trying again. The
 generated workflows do not automatically retry uploads.
 
-## Set up repository generation
+## Review and authorize
 
 When your Aura administrator has configured a provider, workspace owners and
 admins can connect GitHub.com or GitLab.com under **SBOM ingestion**. Select an
