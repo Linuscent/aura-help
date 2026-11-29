@@ -9,18 +9,30 @@ between software components. Open it from **Advanced → Dependency graph** in
 the sidebar, or select **Dependency graph** in the release bar at the top of the
 **Components** or **Risks** view.
 
-It helps teams understand dependency paths and how risks may propagate
-through the software supply chain.
+Links show declared dependencies between components; they are not evidence of
+risk propagation.
 
-![The Dependency Graph Explorer showing the empty state when no dependencies are available.](../../../assets/screenshots/inventory/dependency-graph.png)
+## Graph explorer
 
-## Using the dependency graph
+The **Graph explorer** canvas sits beside a keyboard-accessible **Loaded
+nodes** panel on wide screens; on narrower layouts the panel stacks below the
+canvas, where **Jump to loaded nodes** moves focus to it.
 
-The graph can help answer questions such as:
+- **3D** is the default view; **2D** shows the same loaded nodes and links as a
+  flat view. Switching views does not load more nodes or clear the search.
+- **Fit graph**, zoom, and **Reset view** adjust the camera on loaded content.
+- **Search loaded nodes** filters by name, version, package URL, or ID among
+  loaded nodes only, not the full release inventory.
+- **Focus** frames a node.
+- **Details** opens the component details modal.
+- **Expand neighbors** loads connected direct dependencies.
 
--   Which components depend on each other?
--   How are dependencies connected?
--   Where can security risks propagate?
+### Graphics requirements
+
+Both **3D** and **2D** require WebGL. If graphics can't start or keep running,
+**Interactive graph unavailable** appears; search and **Details** still work,
+**Focus** is unavailable, and **Try again** retries graphics only without
+reloading the graph.
 
 ## Availability
 
