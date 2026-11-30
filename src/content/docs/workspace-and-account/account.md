@@ -15,6 +15,18 @@ Under **Profile**, select the edit icon beside your name, then **Save Name** or
 your current and new passwords. Changing your password does not revoke existing
 API keys.
 
+## Add or change your profile picture
+
+1. Open **Account → Profile**.
+2. Select **Upload picture**, or **Change picture** if you already have one.
+3. Choose a JPG, PNG, or WebP image up to **5 MB** and **25 megapixels**.
+4. Review the preview, then select **Save picture** to apply it or **Cancel**
+   to discard the change.
+
+Aura center-crops your picture to a square. Only the first frame of an animated
+picture is saved. Your picture appears in **Profile** and the Aura dashboard
+user menu. To return to your initials, select **Remove**.
+
 ## Sign-in methods
 
 If Google sign-in is available for your account, you can connect Google as an
