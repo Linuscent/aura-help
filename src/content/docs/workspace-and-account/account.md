@@ -20,12 +20,15 @@ API keys.
 1. Open **Account → Profile**.
 2. Select **Upload picture**, or **Change picture** if you already have one.
 3. Choose a JPG, PNG, or WebP image up to **5 MB** and **25 megapixels**.
-4. Review the preview, then select **Save picture** to apply it or **Cancel**
-   to discard the change.
+4. Review the circular preview. The image starts centered; drag the photo to
+   position it. Click or tap the preview to center on a point, or use the arrow
+   keys while the preview is focused.
+5. Use **Zoom** to adjust the framing. **Reset** restores the original framing.
+6. Select **Save picture** to apply the crop or **Cancel** to discard the change.
 
-Aura center-crops your picture to a square. Only the first frame of an animated
-picture is saved. Your picture appears in **Profile** and the Aura dashboard
-user menu. To return to your initials, select **Remove**.
+Only the selected crop is uploaded and saved, not the original image. Only the
+first frame of an animated picture is saved. Your picture appears in **Profile**
+and the Aura dashboard user menu. To return to your initials, select **Remove**.
 
 ## Sign-in methods
 
