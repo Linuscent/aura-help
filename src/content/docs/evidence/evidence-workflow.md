@@ -76,6 +76,21 @@ originally made the assessment or when that decision was made. Older records may
 show that the capture-time name was not recorded. A content hash identifies the
 captured assessment content; it is not a security certification.
 
+## Review linked requirements for a release
+
+1. Check the selected product and release in the **Compliance workspace**.
+2. Open **Evidence** and review the available records. If you can manage
+   evidence, select **Review linked requirements** to open **Requirements**
+   for the same release. You can also open **Requirements** directly.
+3. Check the recorded applicability, each requirement's evidence state, and
+   the number of linked records. For example, a current SBOM may support one
+   requirement while a separate review sign-off is still missing. If the
+   records cannot be read or the source is unavailable, verify access and
+   availability before treating that as missing evidence.
+4. Note the gaps to follow up on. When recording an internal decision, cite
+   the specific records you reviewed rather than assuming the evidence list
+   is attached automatically.
+
 ## Support an internal release decision
 
 1. Open **Compliance → Overview** for the same release.

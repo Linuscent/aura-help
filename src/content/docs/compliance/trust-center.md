@@ -34,8 +34,33 @@ The Trust Center is organised into tabs:
 - **Access requests**
 - **Vuln reports**
 
-The **Settings** tab is described below. The remaining tabs are available but are
-not covered in detail here.
+## Choose what visitors can see
+
+In **Products**, check the product and exact release before selecting
+**Publish** for that release. By default, once the portal is public, anyone can
+see the vulnerability summary for a listed release. Individual vulnerability
+details (CVEs) and the raw SBOM require approved access. Publishing a release
+does not automatically share a [VEX or VDR report](/compliance/vex-vdr-exports/).
+
+In **Documents**, choose a **Visibility** before you upload:
+
+- **Public** — anyone can open the document from the published portal.
+- **Gated (requires approval)** — visitors can see the listing and request
+  access, but cannot open the file without approval.
+- **Hidden** — the document does not appear on the visitor-facing portal.
+
+After publishing, open the Aura-hosted address in a private window where you
+are signed out. Check that the intended release and public documents are
+visible, and that gated documents show **Request access**, not a public
+download link. Review the portal again after changing what you share.
+
+## Review gated access requests
+
+Visitors select **Request access**, enter their details, and accept the
+non-disclosure agreement (NDA). Review the request and NDA acceptance in
+**Access requests** before choosing **Approve** or **Deny**. When approved,
+the visitor receives a time-limited access link by email. Use **Revoke** to
+end access before it expires.
 
 ## Branding
 
