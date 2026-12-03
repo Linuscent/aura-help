@@ -86,7 +86,18 @@ Before creation, Home shows static Linuscent images of a router, camera, server,
 
 A static fallback after product creation is expected with reduced-motion preferences or a WebGL failure. The written product and preview values remain available, and the creation and upload workflow is unchanged.
 
+## The install option doesn't appear, or installing Aura doesn't work
+
+Installing Aura is optional; you can keep using Aura in a regular browser tab.
+If your browser doesn't offer an option to install Aura, or installing doesn't
+complete, make sure the page has loaded successfully at a valid HTTPS address,
+reload, and check your browser and operating system versions. There is no Aura
+install button or pop-up inside Aura, nothing is downloaded from an app store,
+and sign-in is unchanged; you may need to sign in again. See
+[Install Aura](/getting-started/install-aura/).
+
 ## Related articles
 
 - [SBOM Upload Errors](/troubleshooting/sbom-upload-errors/)
 - [Troubleshoot an SBOM](/sbom/troubleshoot-sbom/)
+- [Install Aura](/getting-started/install-aura/)

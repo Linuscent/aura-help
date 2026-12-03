@@ -323,6 +323,14 @@ If Aura rejects your SBOM or cannot process it, see:
 - [SBOM upload errors](/troubleshooting/sbom-upload-errors/)
 - [SBOM validation errors](/troubleshooting/sbom-validation-errors/)
 
+## Optional: install Aura on your device
+
+Installing Aura is optional and not required for any step above. On supported
+browsers you can add Aura to your desktop or home screen from your browser's
+own menus; nothing is downloaded from an app store, sign-in is unchanged, and
+you can keep using Aura in a regular browser tab. See
+[Install Aura](/getting-started/install-aura/).
+
 ## Related articles
 
 - [Key concepts](/getting-started/key-concepts/)
